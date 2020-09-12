@@ -1,1 +1,1 @@
-Welcome to the main wiki!
+There's nothing here yet. Go to our [open Trello board](https://trello.com/b/jb0SgY1b/sprint-board) to see the status of our project.
